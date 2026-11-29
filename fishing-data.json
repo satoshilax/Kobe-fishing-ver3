@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T11:18:50.115738",
+  "lastUpdated": "2026-11-29T17:33:16.966196",
   "lastUpdatedDisplay": "2026年11月29日(日)",
   "spots": [
     {
@@ -89,13 +89,13 @@
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
-          "fish": "タチウオ",
+          "fish": "サバ",
           "size": "~74.5cm",
           "count": "",
           "method": "",
           "user": "",
           "date": "11/29",
-          "emoji": "🗡️",
+          "emoji": "🐟",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-11-29 11:18"
+    "lastCollected": "2026-11-29 17:33"
   }
 }
