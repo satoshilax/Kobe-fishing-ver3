@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T17:26:44.744645",
-  "lastUpdatedDisplay": "2026年11月28日(土)",
+  "lastUpdated": "2026-11-29T01:44:53.137001",
+  "lastUpdatedDisplay": "2026年11月29日(日)",
   "spots": [
     {
       "name": "須磨海づり公園",
@@ -84,7 +84,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "11/28",
+          "date": "11/29",
           "emoji": "🐠",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -94,7 +94,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "11/28",
+          "date": "11/29",
           "emoji": "🗡️",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -104,7 +104,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "11/28",
+          "date": "11/29",
           "emoji": "🐠",
           "description": "垂水店の釣果情報一覧"
         },
@@ -114,7 +114,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "11/28",
+          "date": "11/29",
           "emoji": "🐟",
           "description": "垂水店の釣果情報一覧"
         }
@@ -130,21 +130,21 @@
     }
   ],
   "tideInfo": {
-    "date": "2026年11月28日(土)",
+    "date": "2026年11月29日(日)",
     "tide": "中潮",
-    "moonAge": 18.2,
+    "moonAge": 19.2,
     "moonName": "十八夜",
     "moonIcon": "🌖",
     "sunrise": "18:58",
-    "sunset": "29:00",
+    "sunset": "28:59",
     "mazume": {
       "morning": "18:28 - 19:28",
-      "evening": "28:30 - 29:30"
+      "evening": "28:29 - 29:29"
     }
   },
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-11-28 17:26"
+    "lastCollected": "2026-11-29 01:44"
   }
 }
