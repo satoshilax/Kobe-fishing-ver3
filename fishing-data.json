@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T02:18:23.253381",
+  "lastUpdated": "2026-11-30T12:44:58.129665",
   "lastUpdatedDisplay": "2026年11月30日(月)",
   "spots": [
     {
@@ -80,7 +80,7 @@
       "catches": [
         {
           "fish": "アジ",
-          "size": "~74.5cm",
+          "size": "",
           "count": "",
           "method": "",
           "user": "",
@@ -90,7 +90,7 @@
         },
         {
           "fish": "サバ",
-          "size": "~74.5cm",
+          "size": "",
           "count": "",
           "method": "",
           "user": "",
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-11-30 02:18"
+    "lastCollected": "2026-11-30 12:44"
   }
 }
