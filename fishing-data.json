@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T03:47:04.103542",
+  "lastUpdated": "2026-12-04T10:28:36.509743",
   "lastUpdatedDisplay": "2026年12月4日(金)",
   "spots": [
     {
@@ -84,23 +84,23 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/3",
+          "date": "12/4",
           "emoji": "🐠",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
-          "fish": "タチウオ",
+          "fish": "カレイ",
           "size": "",
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/3",
-          "emoji": "🗡️",
+          "date": "12/4",
+          "emoji": "🐟",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
           "fish": "アジ",
-          "size": "~40cm",
+          "size": "~25cm",
           "count": "",
           "method": "",
           "user": "",
@@ -110,7 +110,7 @@
         },
         {
           "fish": "メバル",
-          "size": "~40cm",
+          "size": "~25cm",
           "count": "",
           "method": "",
           "user": "",
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-04 03:47"
+    "lastCollected": "2026-12-04 10:28"
   }
 }
