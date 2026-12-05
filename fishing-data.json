@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T17:49:25.659515",
-  "lastUpdatedDisplay": "2026年12月4日(金)",
+  "lastUpdated": "2026-12-05T02:43:00.966598",
+  "lastUpdatedDisplay": "2026年12月5日(土)",
   "spots": [
     {
       "name": "須磨海づり公園",
@@ -104,7 +104,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/4",
+          "date": "12/5",
           "emoji": "🐠",
           "description": "垂水店の釣果情報一覧"
         },
@@ -114,7 +114,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/4",
+          "date": "12/5",
           "emoji": "🐟",
           "description": "垂水店の釣果情報一覧"
         }
@@ -130,21 +130,21 @@
     }
   ],
   "tideInfo": {
-    "date": "2026年12月4日(金)",
-    "tide": "長潮",
-    "moonAge": 24.2,
+    "date": "2026年12月5日(土)",
+    "tide": "若潮",
+    "moonAge": 25.2,
     "moonName": "二十六夜",
     "moonIcon": "🌘",
     "sunrise": "19:01",
-    "sunset": "28:57",
+    "sunset": "28:56",
     "mazume": {
       "morning": "18:31 - 19:31",
-      "evening": "28:27 - 29:27"
+      "evening": "28:26 - 29:26"
     }
   },
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-04 17:49"
+    "lastCollected": "2026-12-05 02:43"
   }
 }
