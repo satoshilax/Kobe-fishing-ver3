@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T13:51:10.251636",
+  "lastUpdated": "2026-12-08T21:15:03.108959",
   "lastUpdatedDisplay": "2026年12月8日(火)",
   "spots": [
     {
@@ -80,21 +80,21 @@
       "catches": [
         {
           "fish": "アジ",
-          "size": "",
+          "size": "~19cm",
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/8",
+          "date": "12/9",
           "emoji": "🐠",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
           "fish": "チヌ",
-          "size": "",
+          "size": "~19cm",
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/8",
+          "date": "12/9",
           "emoji": "🐟",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-08 13:51"
+    "lastCollected": "2026-12-08 21:15"
   }
 }
