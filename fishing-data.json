@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T10:42:17.542712",
+  "lastUpdated": "2026-12-11T18:54:49.723001",
   "lastUpdatedDisplay": "2026年12月11日(金)",
   "spots": [
     {
@@ -84,17 +84,17 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/11",
+          "date": "12/12",
           "emoji": "🐠",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
-          "fish": "シーバス",
+          "fish": "グレ",
           "size": "~86cm",
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/11",
+          "date": "12/12",
           "emoji": "🐟",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-11 10:42"
+    "lastCollected": "2026-12-11 18:54"
   }
 }
