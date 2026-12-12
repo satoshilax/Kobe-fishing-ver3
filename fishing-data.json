@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T02:18:27.388388",
+  "lastUpdated": "2026-12-12T10:50:15.318341",
   "lastUpdatedDisplay": "2026年12月12日(土)",
   "spots": [
     {
@@ -89,7 +89,7 @@
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
-          "fish": "グレ",
+          "fish": "コブダイ",
           "size": "~86cm",
           "count": "",
           "method": "",
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-12 02:18"
+    "lastCollected": "2026-12-12 10:50"
   }
 }
