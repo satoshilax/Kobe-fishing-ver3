@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T00:00:28.582623",
+  "lastUpdated": "2026-12-21T09:57:28.670102",
   "lastUpdatedDisplay": "2026年12月21日(月)",
   "spots": [
     {
@@ -84,7 +84,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/20",
+          "date": "12/21",
           "emoji": "🐠",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -94,7 +94,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/20",
+          "date": "12/21",
           "emoji": "🐟",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -109,13 +109,13 @@
           "description": "垂水店の釣果情報一覧"
         },
         {
-          "fish": "チヌ",
+          "fish": "タチウオ",
           "size": "~55cm",
           "count": "",
           "method": "",
           "user": "",
           "date": "12/21",
-          "emoji": "🐟",
+          "emoji": "🗡️",
           "description": "垂水店の釣果情報一覧"
         }
       ]
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-21 00:00"
+    "lastCollected": "2026-12-21 09:57"
   }
 }
