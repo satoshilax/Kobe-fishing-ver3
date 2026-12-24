@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T09:42:49.820438",
+  "lastUpdated": "2026-12-24T16:15:02.764308",
   "lastUpdatedDisplay": "2026年12月24日(木)",
   "spots": [
     {
@@ -84,7 +84,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/23",
+          "date": "12/25",
           "emoji": "🐠",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -94,7 +94,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/23",
+          "date": "12/25",
           "emoji": "🐟",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-24 09:42"
+    "lastCollected": "2026-12-24 16:15"
   }
 }
