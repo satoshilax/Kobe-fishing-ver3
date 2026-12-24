@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:59:58.467576",
+  "lastUpdated": "2026-12-24T09:42:49.820438",
   "lastUpdatedDisplay": "2026年12月24日(木)",
   "spots": [
     {
@@ -104,7 +104,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/23",
+          "date": "12/24",
           "emoji": "🐠",
           "description": "垂水店の釣果情報一覧"
         },
@@ -114,7 +114,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/23",
+          "date": "12/24",
           "emoji": "🐟",
           "description": "垂水店の釣果情報一覧"
         }
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-24 00:59"
+    "lastCollected": "2026-12-24 09:42"
   }
 }
