@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T09:42:31.748885",
+  "lastUpdated": "2026-12-27T15:58:16.903784",
   "lastUpdatedDisplay": "2026年12月27日(日)",
   "spots": [
     {
@@ -89,7 +89,7 @@
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
-          "fish": "サバ",
+          "fish": "メバル",
           "size": "",
           "count": "",
           "method": "",
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-27 09:42"
+    "lastCollected": "2026-12-27 15:58"
   }
 }
