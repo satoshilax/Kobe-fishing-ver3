@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T15:36:05.834834",
-  "lastUpdatedDisplay": "2026年12月26日(土)",
+  "lastUpdated": "2026-12-27T00:13:13.315907",
+  "lastUpdatedDisplay": "2026年12月27日(日)",
   "spots": [
     {
       "name": "須磨海づり公園",
@@ -84,7 +84,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/26",
+          "date": "12/27",
           "emoji": "🐠",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -94,7 +94,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/26",
+          "date": "12/27",
           "emoji": "🐟",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -130,9 +130,9 @@
     }
   ],
   "tideInfo": {
-    "date": "2026年12月26日(土)",
-    "tide": "若潮",
-    "moonAge": 16.7,
+    "date": "2026年12月27日(日)",
+    "tide": "中潮",
+    "moonAge": 17.7,
     "moonName": "十八夜",
     "moonIcon": "🌖",
     "sunrise": "19:04",
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-26 15:36"
+    "lastCollected": "2026-12-27 00:13"
   }
 }
