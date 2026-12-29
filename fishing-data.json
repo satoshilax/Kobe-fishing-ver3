@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T10:18:18.296533",
+  "lastUpdated": "2026-12-29T17:01:23.164613",
   "lastUpdatedDisplay": "2026年12月29日(火)",
   "spots": [
     {
@@ -80,21 +80,21 @@
       "catches": [
         {
           "fish": "アジ",
-          "size": "",
+          "size": "~32cm",
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/29",
+          "date": "12/30",
           "emoji": "🐠",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
         {
           "fish": "メバル",
-          "size": "",
+          "size": "~32cm",
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/29",
+          "date": "12/30",
           "emoji": "🐟",
           "description": "神戸ハーバー店の釣果情報一覧"
         },
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-29 10:18"
+    "lastCollected": "2026-12-29 17:01"
   }
 }
