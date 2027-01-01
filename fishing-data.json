@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T17:02:51.982965",
-  "lastUpdatedDisplay": "2026年12月31日(木)",
+  "lastUpdated": "2027-01-01T01:44:21.074778",
+  "lastUpdatedDisplay": "2027年1月1日(金)",
   "spots": [
     {
       "name": "須磨海づり公園",
@@ -130,9 +130,9 @@
     }
   ],
   "tideInfo": {
-    "date": "2026年12月31日(木)",
+    "date": "2027年1月1日(金)",
     "tide": "小潮",
-    "moonAge": 21.7,
+    "moonAge": 22.7,
     "moonName": "下弦の月",
     "moonIcon": "🌗",
     "sunrise": "19:03",
@@ -145,6 +145,6 @@
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2026-12-31 17:02"
+    "lastCollected": "2027-01-01 01:44"
   }
 }
