@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T17:13:19.911950",
-  "lastUpdatedDisplay": "2027年1月1日(金)",
+  "lastUpdated": "2027-01-02T01:45:22.443987",
+  "lastUpdatedDisplay": "2027年1月2日(土)",
   "spots": [
     {
       "name": "須磨海づり公園",
@@ -80,7 +80,7 @@
       "catches": [
         {
           "fish": "アジ",
-          "size": "~32cm",
+          "size": "~25cm",
           "count": "",
           "method": "",
           "user": "",
@@ -90,7 +90,7 @@
         },
         {
           "fish": "サバ",
-          "size": "~32cm",
+          "size": "~25cm",
           "count": "",
           "method": "",
           "user": "",
@@ -104,7 +104,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/31",
+          "date": "1/2",
           "emoji": "🐠",
           "description": "垂水店の釣果情報一覧"
         },
@@ -114,7 +114,7 @@
           "count": "",
           "method": "",
           "user": "",
-          "date": "12/31",
+          "date": "1/2",
           "emoji": "🐟",
           "description": "垂水店の釣果情報一覧"
         }
@@ -130,21 +130,21 @@
     }
   ],
   "tideInfo": {
-    "date": "2027年1月1日(金)",
-    "tide": "小潮",
-    "moonAge": 22.7,
+    "date": "2027年1月2日(土)",
+    "tide": "長潮",
+    "moonAge": 23.7,
     "moonName": "下弦の月",
     "moonIcon": "🌗",
-    "sunrise": "19:03",
+    "sunrise": "19:02",
     "sunset": "28:55",
     "mazume": {
-      "morning": "18:33 - 19:33",
+      "morning": "18:32 - 19:32",
       "evening": "28:25 - 29:25"
     }
   },
   "stats": {
     "totalCatches": 8,
     "sources": 5,
-    "lastCollected": "2027-01-01 17:13"
+    "lastCollected": "2027-01-02 01:45"
   }
 }
